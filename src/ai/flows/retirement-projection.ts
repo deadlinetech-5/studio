@@ -39,7 +39,8 @@ const RetirementProjectionOutputSchema = z.object({
     .number()
     .describe(
       'The percentage of the retirement goal that is projected to be met.'
-    ),\n  investmentAdvice: z
+    ),
+  investmentAdvice: z
     .string()
     .describe(
       'Personalized investment advice based on the user\'s input and risk preference.'
@@ -68,7 +69,8 @@ Retirement Age: {{{retirementAge}}}
 Current Age: {{{currentAge}}}
 Risk Preference: {{{riskPreference}}}
 
-Based on this information, project the retirement corpus and give investment advice.`,\n});
+Based on this information, project the retirement corpus and give investment advice.`,
+});
 
 const retirementProjectionFlow = ai.defineFlow(
   {
