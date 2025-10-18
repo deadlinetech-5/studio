@@ -125,6 +125,7 @@ export function SignUpForm() {
                       onClick={() => setShowMpin(!showMpin)}
                       className="text-muted-foreground"
                       aria-label={showMpin ? "Hide MPIN" : "Show MPIN"}
+                      suppressHydrationWarning
                     >
                       {showMpin ? (
                         <EyeOff className="h-5 w-5" />
